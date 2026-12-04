@@ -5,3 +5,8 @@ jobs/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Local editor settings, job intake, and generated PDF output.
+/.idea/
+/intake/job_description.txt
+/pdf_gen/pdf/

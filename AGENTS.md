@@ -73,7 +73,7 @@ Example:
 - `@job_description.txt` — target role
 - `@application_questions.txt` — user-defined application questions (optional)
 
-`job_description.txt` should contain raw pasted role content only. Do not include a "Compressed Summary" template block in that file.
+Create the ignored `intake/job_description.txt` locally for each target role, or pass a different local posting via `--job-description`. `job_description.txt` should contain raw pasted role content only. Do not include a "Compressed Summary" template block in that file.
 
 ## Workflow
 1. Compact `job_description.txt` into a short structured role summary.

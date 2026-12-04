@@ -33,7 +33,7 @@ To force a history snapshot before regenerating even when the JD is unchanged:
 ./scripts/prepare_application.sh --company apple --job-description ./intake/job_description.txt --snapshot
 ```
 
-`job_description.txt` should be raw pasted content only. If a `# Compressed Summary` placeholder exists, `prepare_application.sh` strips it automatically in the company workspace copy.
+Save the target role's posting in `intake/job_description.txt` before running the command, or pass a different file with `--job-description`. The default intake file is local and ignored. `job_description.txt` should be raw pasted content only. If a `# Compressed Summary` placeholder exists, `prepare_application.sh` strips it automatically in the company workspace copy.
 
 If the same company already has outputs and the incoming job description changes, `prepare_application.sh` creates an automatic snapshot under:
 ```text
