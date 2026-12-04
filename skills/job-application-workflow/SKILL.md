@@ -28,7 +28,7 @@ You authorize uploading your prepared résumé to an official employer or applic
    - `preferences.md`
    - `resume_quality_guide.md`
    - `profile_links.md`
-3. Read `intake/job_description.txt`.
+3. Read the supplied job description or the ignored local `intake/job_description.txt`.
 4. If the user wants application answers, also read `intake/application_questions.txt`.
 5. Create or update the company workspace under `jobs/<company_slug>/`.
 6. Generate:
