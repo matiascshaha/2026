@@ -1,4 +1,4 @@
-# Job Application Workflow
+# Job Search Workflows
 
 ## Retrieve context with an agent
 
@@ -14,13 +14,13 @@ python3 scripts/agent.py validate
 The read-only interface exposes canonical context, source hashes, and stable
 achievement references as JSON. Start with the compact index and retrieve only
 relevant evidence. [Context interface](docs/agent-workflow.md) ·
-[Contribution guide](CONTRIBUTING.md) ·
-[Career system goals, requirements, and design](docs/career-system/README.md).
+[Contribution guide](CONTRIBUTING.md).
 
 Keep new private notes/exports in `.private/` and generated packages in `jobs/`.
-This repository is public. The tooling does not submit applications or change a job
-radar. The career-system documents describe a proposed integration and audit trail;
-autopilot implementation is not enabled. The manual application workflow follows.
+This repository is public. It supplies career context and the
+[Job Radar filter](context/job_search_filter.md). The live Job Radar schedule and
+submission controls are managed outside this repository. The scripts below prepare
+application materials; they do not submit applications.
 
 ## Daily Flow (2 commands + 1 prompt)
 1. Prepare workspace for a company:
