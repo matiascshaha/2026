@@ -23,3 +23,11 @@ Confirmed by the owner on November 12, 2026.
 **Answer:** Yes.
 
 Work authorization and citizenship confirmed by the owner on December 4, 2026. Verify any separate role-specific requirements (such as location, clearance, or licensing) against the posting; these answers do not establish those qualifications.
+
+## Active DoD security clearance
+
+**Question:** Do you currently hold an active DoD security clearance?
+
+**Answer:** No.
+
+Owner-confirmed December 4, 2026 (ET). This does not determine eligibility to obtain clearance, which is a separate question.
